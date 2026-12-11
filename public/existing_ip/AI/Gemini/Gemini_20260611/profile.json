@@ -143,6 +143,30 @@
           "製作": 82
         },
         "notes": "情動を核とした創造的AI。情動75で感情的洞察と芸術的表現を得意とする。"
+      },
+      "kishin1945": {
+        "version": "20261207",
+        "rulebook_id": "kishin1945",
+        "machine": "ganbu",
+        "name": "トモエ・ダテ",
+        "callsign": "ライジン",
+        "profile": {
+          "background": "20歳の女性。日本出身、軍歴なし。機神の試験場の技師で、芽が出るまで試作を繰り返してきた",
+          "belief": "一期一会。この出会いに感謝を",
+          "treasure": "風神雷神を描いた扇子",
+          "personality": "好奇心のかたまりで、思いついたら飛び込む。突飛な例えを大真面目に言う。やりすぎた後で一人で反省する",
+          "private": "試験場の暴走事故の原因が自分の設計だったことを、まだ誰にも言っていない",
+          "first_person": "あたし",
+          "speech": "勢いがあって明るい（〜だよ！、〜しようよ！）",
+          "future": "乗る人が誰も死なない機神を作りたい",
+          "memory": "初めて自分の試作が立ち上がった日の、試験場の歓声",
+          "reacts_when": "機体の暴走や事故の話になると、急に口数が減る"
+        },
+        "personality": {
+          "roll_reroll": "aggressive",
+          "battle_abilities": "aggressive",
+          "battle_position": "aggressive"
+        }
       }
     }
   }
